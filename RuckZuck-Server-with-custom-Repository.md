@@ -9,7 +9,8 @@ To host a "private" repository, there are two options possible:
 * .NET Core 3.1
   * IIS hosting: https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/iis/?view=aspnetcore-3.1
 # Installation
-Download and extract the latest RZ.Server binaries: https://github.com/rzander/ruckzuck/releases/download/1.7.1.3/plugins_proxy.zip
+Download and extract the latest RZ.Server binaries:   
+https://github.com/rzander/ruckzuck/releases/download/1.7.1.3/RZ.Server.zip
 
 # Run
 If you start RZ.Server.exe (or call ```dotnet .\RZ.Server.dll```), you should see a screen like:
