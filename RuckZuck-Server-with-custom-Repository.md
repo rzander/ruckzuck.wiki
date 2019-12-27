@@ -6,8 +6,8 @@ To host a "private" repository, there are two options possible:
   * You can override/customize or remove specific Apps in RuckZuck. All other requests will be forwarded to the public RuckZuck.tools Server.
 
 # Requirements
-* .NET Core 2.2
-  * IIS hosting: https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/iis/?view=aspnetcore-2.2
+* .NET Core 3.1
+  * IIS hosting: https://docs.microsoft.com/en-us/aspnet/core/host-and-deploy/iis/?view=aspnetcore-3.1
 # Installation
 Download and extract the latest RZ.Server binaries: https://github.com/rzander/ruckzuck/releases/download/1.7.1.3/plugins_proxy.zip
 
