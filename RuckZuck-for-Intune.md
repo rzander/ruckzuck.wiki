@@ -29,7 +29,8 @@ What it does:
 * PreRequisite Apps are generate multiple times in Intune as the tool does not check if the App already exists
 * ~~*AdobeReader DC* and *AdobeReader DC MUI* do expect to have a previous Version of AdobeReader installed.~~
 * Sometimes the SW has a status *Failed* in CompanyPortal but SW is installed. If you retry, the installation state switches to *Installed*
+* PowerShell limitations in Windows Sandbox (1909+)
 
 # Download
 Get a preview Version:
-https://github.com/rzander/ruckzuck/releases/download/1.7.1.2/RZ4Intune.exe
+https://github.com/rzander/ruckzuck/releases/download/1.7.1.3/RZ4Intune.exe
