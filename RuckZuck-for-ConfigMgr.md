@@ -41,6 +41,23 @@ Be Aware the RuckZuck Repository is a common repository and not specific to Conf
 ![](/content/images/2017/06/RZ4CM.png)
   - "Download files and create CM App.." will download the full content when creating the App. Clients can get all the files from a local DP.
   - "Create App with Bootstrap.exe" will generate a little executable (~60KB). This .exe will download the required content from the Internet when running. This allows to save disk-space in DEMO environment or to reduce Network-traffic in scenarios where the Clients are accessing the DP over Internet.
+`
+### automatically update Applications
+If you do not want to use the GUI, you can automate the application update process:
+```PowerShell
+#Load the RZ4ConfigMgr Assembly
+[System.Reflection.Assembly]::LoadFrom((Join-Path $(Split-Path $env:SMS_ADMIN_UI_PATH) RZ4CM.exe)) | Out-Null
+$RZ = New-Object RuckZuck_Tool.PSRZ4ConfigMgr
+
+#detect SW Updates
+$RZ.Scan()
+
+#Show details of detected Updates
+$RZ.SWUpdates
+
+#Update all detected Updates
+$RZ.Update()
+```
 
 ### Configuration
 RZ4CM is ready to use right after the installation, but ==there are some settings that should be changed==... All the Settings are stored in the file **..\Microsoft Configuration Manager\AdminConsole\bin\RZ4CM.exe.config**. You can edit this file with a simple Text-Editor. And: make a Backup of the .config file, just in case of...
