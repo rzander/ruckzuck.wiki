@@ -1,4 +1,4 @@
-RZGet is a portable command-line tool to update and install Software from the RuckZuck Repository or from local JSON Files. 
+**RZGet** is a portable command-line tool to update and install Software from the RuckZuck Repository or from local JSON Files. 
 It's the successor of RZUpdate.exe. 
 
 Download: https://github.com/rzander/ruckzuck/releases/download/1.7.1.5/RZGet.exe
