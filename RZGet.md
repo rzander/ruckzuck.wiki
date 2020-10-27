@@ -10,6 +10,7 @@ Install a Sepcific Version : `RZGet.exe install --name "<ProductName>" --vendor 
 
 **Update:**  
 Update all missing updates : `RZGet.exe update --all`  
+Update missing updates with excludes: `RZGet.exe update --all --exclude "<Shortname>" ["<Shortname2>"] `  
 Show all missing updates : `RZGet.exe update --list --all`  
 check if a Software requires an update : `RZGet.exe update --list "<Shortname>"`  
 Update a Software from Shortname : `RZGet.exe update "<Shortname>" ["<Shortname2>"]`  
