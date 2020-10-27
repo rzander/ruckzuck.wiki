@@ -4,15 +4,15 @@ It's the successor of RZUpdate.exe.
 Download: https://github.com/rzander/ruckzuck/releases/download/1.7.1.5/RZGet.exe
 
 **Install:**  
-Install a Software from Shortname : `RZGet.exe install "<Shortname>"[;"<Shortname2>"]`  
-Install a Software from JSON File : `RZGet.exe install "<JSON full path>"[;"<JSON full path>"] `  
+Install a Software from Shortname : `RZGet.exe install "<Shortname>" ["<Shortname2>"]`  
+Install a Software from JSON File : `RZGet.exe install "<JSON full path>" ["<JSON full path>"] `  
 Install a Sepcific Version : `RZGet.exe install --name "<ProductName>" --vendor "<Manufacturer>" --version "<ProductVersion>"  `
 
 **Update:**  
 Update all missing updates : `RZGet.exe update --all`  
 Show all missing updates : `RZGet.exe update --list --all`  
 check if a Software requires an update : `RZGet.exe update --list "<Shortname>"`  
-Update a Software from Shortname : `RZGet.exe update "<Shortname>"[;"<Shortname2>"]`  
+Update a Software from Shortname : `RZGet.exe update "<Shortname>" ["<Shortname2>"]`  
 
 **Show:**  
 Show Metadata : `RZGet.exe show "<Shortname>"`  
