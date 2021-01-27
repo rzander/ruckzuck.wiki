@@ -32,5 +32,5 @@ What it does:
 * PowerShell limitations in Windows Sandbox (1909+)
 
 # Download
-Get a preview Version:
-https://github.com/rzander/ruckzuck/releases/download/1.7.1.3/RZ4Intune.exe
+Get a Version:
+https://github.com/rzander/ruckzuck/releases/download/1.7.2.1/RZ4Intune.exe
