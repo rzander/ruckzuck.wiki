@@ -1,6 +1,9 @@
+# Aug22: An ApiKey will be required to get definitions
+As the API is more and more overloaded with requests that will bulk dump the software definitions, the API function "GetSoftwares" will require an APIKey in the new future. API-Keys can be requested by sending me a DM or by opening an Issue here on GitHub.
+
 # Get URL:
 + Description: get the current REST-API URL. CustomerID can be used in the future to redirect to private or custom repositories.
-+ Syntax: **GET** ` https://ruckzuck.tools/rest/v2/geturl[?customerid={customerkey}]`  
++ Syntax: **GET** ` https://ruckzuck.tools/rest/v2/geturl[?customerid={customerkey}][apikey={your API Key}]`  
 + Response: string with current URL of the REST API
 
 ## PowerShell Example:
@@ -23,9 +26,9 @@ $cat = Invoke-RestMethod -Uri "$($url)/rest/v2/getcatalog"
 $cat | select ShortName, Downloads | Sort-Object ShortName
 ```
 
-# Get Software
+# Get Software (API Key required)
 + Description: get software package definitions.
-+ Syntax: **GET** ` https://{URL}/getsoftwares?[shortname={product shortname}][name={productname}&ver={productversion}&man={manufacturer}][&image={true|false]`. Wildcards within the parameters are **not** supported. Use the *image=true* option to get the product icon in binary format.
++ Syntax: **GET** ` https://{URL}/getsoftwares?apikey={your API Key}&[shortname={product shortname}][name={productname}&ver={productversion}&man={manufacturer}][&image={true|false]`. Wildcards within the parameters are **not** supported. Use the *image=true* option to get the product icon in binary format.
 + Response: JSON Array of Software-Items. Most products have one Item, but a software can have multiple items e.g. based on architecture or language. 
 
 example result:
