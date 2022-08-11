@@ -1,5 +1,5 @@
 # Aug22: An ApiKey will be required to get definitions
-As the API is more and more overloaded with requests that will bulk dump the software definitions, the API function "GetSoftwares" will require an APIKey in the new future. API-Keys can be requested by sending me a DM or by opening an Issue here on GitHub.
+As the API is more and more overloaded with requests that will bulk dump the software definitions, the API function "GetSoftwares" will require an APIKey . API-Keys can be requested by sending me a DM or by opening an Issue here on GitHub.
 
 # Get URL:
 + Description: get the current REST-API URL. CustomerID can be used in the future to redirect to private or custom repositories.
