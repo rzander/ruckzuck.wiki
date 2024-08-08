@@ -1,3 +1,5 @@
+# Aug24: Rate limiting
+Rate limiting on API calls is active for: **getsoftwares** and **checkforupdate**. Currently 5req/min are allowed.
 # Aug22: An ApiKey will be required to get definitions
 As the API is more and more overloaded with requests that will bulk dump the software definitions, the API function "GetSoftwares" will require an APIKey . API-Keys can be requested by sending me a DM or by opening an Issue here on GitHub.
 
