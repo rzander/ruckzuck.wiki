@@ -29,7 +29,7 @@ Search for installed SW: `RZGet.exe search --isinstalled true`
 Search for a manufacturer: `RZGet.exe search --manufacturer zander`  
 Search for a shortname and return PowerShell Object: `RZGet.exe search --shortname ruckzuck | convertfrom-json`
 
-**UnInstall:**
+**UnInstall:**  
 UnInstall a Software from Shortname : `RZGet.exe uninstall "<Shortname>"[;"<Shortname2>"] [/cleanup]`  
 UnInstall a Software from JSON File : `RZGet.exe uninstall "<JSON full path>"[;"<JSON full path>"]`  
 UnInstall a Sepcific Version : `RZGet.exe uninstall --name "<ProductName>" --vendor "<Manufacturer>" --version "<ProductVersion>"`  
